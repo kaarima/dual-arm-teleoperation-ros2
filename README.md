@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/bc1ce17e-2018-4b5a-b0b2-624621656b53
+
 # dual-arm teleoperation, ROS 2
 
 two robot arms copy your hands from a plain webcam. no gloves, no mocap, just questionable posture.
