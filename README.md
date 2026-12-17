@@ -1,6 +1,6 @@
 
 
-https://github.com/user-attachments/assets/bc1ce17e-2018-4b5a-b0b2-624621656b53
+<img width="720" height="406" alt="dual_arm_teleop" src="https://github.com/user-attachments/assets/be856de7-4b3c-47a9-a41e-3b357fd0eec4" />
 
 # dual-arm teleoperation, ROS 2
 
